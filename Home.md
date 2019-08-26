@@ -26,6 +26,7 @@ Del cielo caeran consumibles que ayudaran a los jugadores a recuperar su salud, 
 ![Alt Text](https://github.com/MiguelASG/SmashTheCOOPy/blob/master/images/diagrama%20de%20clases.PNG)
 
 # Histotias de usuario
+https://tree.taiga.io/project/miguelasg-smashthecoopy/backlog
 
 
 
