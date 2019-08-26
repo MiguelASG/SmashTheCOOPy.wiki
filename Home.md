@@ -22,10 +22,10 @@ Del cielo caeran consumibles que ayudaran a los jugadores a recuperar su salud, 
 .
 
 ## Adicionales
-## Diagrama de clases
+# Diagrama de clases
 ![Alt Text](https://github.com/MiguelASG/SmashTheCOOPy/blob/master/images/diagrama%20de%20clases.PNG)
 
-## Histotias de usuario
+# Histotias de usuario
 
 
 
